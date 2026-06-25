@@ -1,4 +1,4 @@
-# Student Performance Analysis - Exploratory Data Analysis (EDA)
+#📊 Student Performance Analysis - Exploratory Data Analysis (EDA)
 
 ## Project Overview
 
@@ -232,6 +232,6 @@ python student_eda.py
 
 ## Author
 
-Ramya
+Ramya Sri Pichuka ✨
 
 CodeAlpha Data Analytics Internship Project
