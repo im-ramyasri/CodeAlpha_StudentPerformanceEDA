@@ -1,4 +1,4 @@
-#📊 Student Performance Analysis - Exploratory Data Analysis (EDA)
+# 📊Student Performance Analysis - Exploratory Data Analysis (EDA)
 
 ## Project Overview
 
